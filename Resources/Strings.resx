@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ConfiguresFeatureSuggestionSettingDescription" xml:space="preserve">
+    <value>Configures feature suggestion</value>
+  </data>
+  <data name="ToSaveTheChangesGloballyChooseThisComputer_Text" xml:space="preserve">
+    <value>To save the changes globally, choose 'This computer' in the drop-down under 'Save'. </value>
+  </data>
+  <data name="Invalid_ComboBoxElement_Text" xml:space="preserve">
+    <value>Invalid</value>
+  </data>
+  <data name="_PerformCleanupPeriodically_BoolOption_Text" xml:space="preserve">
+    <value>Delete outdated files in listed locations on schedule</value>
+  </data>
+  <data name="OK_Button_Text" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ErrorOccurred_Text" xml:space="preserve">
+    <value>Error occurred</value>
+  </data>
+  <data name="RunningCleanup_Result_Text" xml:space="preserve">
+    <value>Running cleanup…</value>
+  </data>
+  <data name="COMReferencesAreAvailableOnlyOnWindows_Text" xml:space="preserve">
+    <value>COM references are available only on Windows</value>
+  </data>
+  <data name="PathTemplates_StringColumnFromKey_Text" xml:space="preserve">
+    <value>Path template</value>
+  </data>
+  <data name="UnitTesting_Session_OutputPanel_Header_Running" xml:space="preserve">
+    <value>{0} is running</value>
+  </data>
+  <data name="PreviewPanelSplitterVerticalProportionSettingDescription" xml:space="preserve">
+    <value>Preview panel splitter vertical proportion</value>
+  </data>
+  <data name="DeleteEverythingInEveryLocationIgnore_Text" xml:space="preserve">
+    <value>Delete all files and folders in all listed locations</value>
+  </data>
+  <data name="CanTEvaluateANameForCOMTypeFrom__Text" xml:space="preserve">
+    <value>Can't evaluate a name for COM type from '{0}'</value>
+  </data>
+  <data name="OtherLibraries_Text" xml:space="preserve">
+    <value>Other Libraries</value>
+  </data>
+  <data name="PathAlreadyExists_Text" xml:space="preserve">
+    <value>Path already exists</value>
+  </data>
+  <data name="PathDoesnTExistAndWillBeCreated_Text" xml:space="preserve">
+    <value>Path doesn't exist and will be created</value>
+  </data>
+  <data name="CleanupInterrupted_Result_Text" xml:space="preserve">
+    <value>Cleanup interrupted</value>
+  </data>
+  <data name="TestRunner_DefaultSettings_Name" xml:space="preserve">
+    <value>Test Runner Default Settings</value>
+  </data>
+  <data name="FilesAndFoldersToClean_Header_Text" xml:space="preserve">
+    <value>Locations</value>
+  </data>
+  <data name="UnknownError_Text" xml:space="preserve">
+    <value>Unknown error</value>
+  </data>
+  <data name="NextSearchResult_DescriptionText" xml:space="preserve">
+    <value>_Next Search Result</value>
+  </data>
+  <data name="SynchronizeWithFileSystemActionText" xml:space="preserve">
+    <value>Synchronize with File System</value>
+  </data>
+  <data name="Validation_Validators_MustBeValidNamespace_Text" xml:space="preserve">
+    <value>The value is not a valid namespace</value>
+  </data>
+  <data name="Save_Caption" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="CompactLOHActionText" xml:space="preserve">
+    <value>Compact LOH</value>
+  </data>
+  <data name="CanTLoadCOMTypeFrom_ErrorCode__Text" xml:space="preserve">
+    <value>Unable to load COM type from '{0}', error code: {1}</value>
+  </data>
+  <data name="DumpNuGetNuGetLockFileTrackerActionText" xml:space="preserve">
+    <value>Dump NuGet NuGetLockFileTracker</value>
+  </data>
+  <data name="CleanUpAll_Selected_Button_Text" xml:space="preserve">
+    <value>_Delete All in Selected</value>
+  </data>
+  <data name="PreviewPanelSplitterHorizontalPositionSettingDescription" xml:space="preserve">
+    <value>Preview panel splitter horizontal position</value>
+  </data>
+  <data name="WhetherPreviewPanelIsVisibleSettingDescription" xml:space="preserve">
+    <value>Whether preview panel is visible</value>
+  </data>
+  <data name="Days_Postfix_Text" xml:space="preserve">
+    <value>days</value>
+  </data>
+  <data name="SuggestionNotification_SuggestionNotification_Don_t_show_again" xml:space="preserve">
+    <value>Don't show again</value>
+  </data>
+  <data name="Projects_Text" xml:space="preserve">
+    <value>Projects</value>
+  </data>
+  <data name="Delete_All_Button_Text" xml:space="preserve">
+    <value>Delete _All</value>
+  </data>
+  <data name="TempFolder_Text" xml:space="preserve">
+    <value>Temp folder</value>
+  </data>
+  <data name="ExpandAll_DescriptionText" xml:space="preserve">
+    <value>_Expand All</value>
+  </data>
+  <data name="MoveUp_DescriptionText" xml:space="preserve">
+    <value>Move _up</value>
+  </data>
+  <data name="Browse_FilePath_Button_Text" xml:space="preserve">
+    <value>…</value>
+  </data>
+  <data name="Interrupted_Text" xml:space="preserve">
+    <value>Interrupted</value>
+  </data>
+  <data name="UnitTesting_Session_OutputPanel_Header_Ignored" xml:space="preserve">
+    <value>{0} ignored</value>
+  </data>
+  <data name="Validation_Validators_Required_Text" xml:space="preserve">
+    <value>{0} is required</value>
+  </data>
+  <data name="DumpOutputAssembliesActionText" xml:space="preserve">
+    <value>Dump Output Assemblies</value>
+  </data>
+  <data name="ManualCleanup_Header_Text" xml:space="preserve">
+    <value>Manual cleanup</value>
+  </data>
+  <data name="WaitSolutionPerClientComponentsCompose_Text" xml:space="preserve">
+    <value>Waiting for client-specific solution components</value>
+  </data>
+  <data name="No_Button_Text" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="DumpNuGetIconLoaderActionText" xml:space="preserve">
+    <value>Dump NuGet IconLoader</value>
+  </data>
+  <data name="CanNotReadAssemblyMetadataFrom__Text" xml:space="preserve">
+    <value>Unable to read assembly metadata from '{0}'.</value>
+  </data>
+  <data name="No_Text" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="DumpMsbuildDataActionText" xml:space="preserve">
+    <value>Dump Msbuild Data</value>
+  </data>
+  <data name="GoToNextLocationActionText" xml:space="preserve">
+    <value>Go to Next Location</value>
+  </data>
+  <data name="SuggestionNotification_SuggestionNotification_Learn_More" xml:space="preserve">
+    <value>Learn more</value>
+  </data>
+  <data name="DumpNuGetNuGetFolderManagerActionText" xml:space="preserve">
+    <value>Dump NuGet NuGetFolderManager</value>
+  </data>
+  <data name="COMLibraries_Text" xml:space="preserve">
+    <value>COM Libraries</value>
+  </data>
+  <data name="DumpChangeManagerActionText" xml:space="preserve">
+    <value>Dump Change Manager</value>
+  </data>
+  <data name="Add_Button_Text" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Remove_Button_Text" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="_DaysBetweenAutomaticCleanups_IntOption_Text" xml:space="preserve">
+    <value>_Perform scheduled cleanup each</value>
+  </data>
+  <data name="_Outdated_Total_Text" xml:space="preserve">
+    <value>{0} outdated, {1} total</value>
+  </data>
+  <data name="DumpNuGetActionGroupText" xml:space="preserve">
+    <value>Dump NuGet</value>
+  </data>
+  <data name="NoMatchingFilesFound_Text" xml:space="preserve">
+    <value>No matching files found</value>
+  </data>
+  <data name="DumpNonBlittableStructsActionText" xml:space="preserve">
+    <value>Dump Non-Blittable Structs</value>
+  </data>
+  <data name="SystemLibraries_Text" xml:space="preserve">
+    <value>System Libraries</value>
+  </data>
+  <data name="_Cleared_Result_Text" xml:space="preserve">
+    <value>{0} of disk space is freed</value>
+  </data>
+  <data name="DiskCleanupOptionPageTitle" xml:space="preserve">
+    <value>Disk Cleanup</value>
+  </data>
+  <data name="DumpAllTargetFrameworkScopesActionText" xml:space="preserve">
+    <value>Dump All Target Framework Scopes</value>
+  </data>
+  <data name="HowItWorks_Text" xml:space="preserve">
+    <value>How it works</value>
+  </data>
+  <data name="PreviewPanelSplitterVerticalPositionSettingDescription" xml:space="preserve">
+    <value>Preview panel splitter vertical position</value>
+  </data>
+  <data name="SelectFiles_Caption" xml:space="preserve">
+    <value>Select Files</value>
+  </data>
+  <data name="Edit_DescriptionText" xml:space="preserve">
+    <value>_Edit</value>
+  </data>
+  <data name="TheFile__Text" xml:space="preserve">
+    <value>the file {0}</value>
+  </data>
+  <data name="PathCannotBeEmpty_Text" xml:space="preserve">
+    <value>Path cannot be empty</value>
+  </data>
+  <data name="DumpDocumentMarkupActionText" xml:space="preserve">
+    <value>Dump Document Markup</value>
+  </data>
+  <data name="Add_DescriptionText" xml:space="preserve">
+    <value>_Add</value>
+  </data>
+  <data name="PathIsNotAbsolute_Text" xml:space="preserve">
+    <value>Path is not absolute</value>
+  </data>
+  <data name="ProducesCircularDependency_Text" xml:space="preserve">
+    <value>produces circular dependency</value>
+  </data>
+  <data name="DumpFleetDocumentsActionText" xml:space="preserve">
+    <value>Dump Fleet Backend Documents</value>
+  </data>
+  <data name="RecentlyAddedReferencePathsSettingDescription" xml:space="preserve">
+    <value>Recently added reference paths</value>
+  </data>
+  <data name="Validation_Validators_FileAlreadyExists_Text" xml:space="preserve">
+    <value>File with the same name already exists</value>
+  </data>
+  <data name="UnitTesting_Session_OutputPanel_Header_Pending" xml:space="preserve">
+    <value>{0} is pending</value>
+  </data>
+  <data name="DumpLevelDbMapsStatsActionText" xml:space="preserve">
+    <value>Dump LevelDb maps stats</value>
+  </data>
+  <data name="DumpTargetFrameworkIdsActionText" xml:space="preserve">
+    <value>Dump TargetFrameworkIds</value>
+  </data>
+  <data name="DeleteEverythingInTheSelectedLocation_Text" xml:space="preserve">
+    <value>Delete all files and folders in the selected location</value>
+  </data>
+  <data name="ActionBarActionGroupText" xml:space="preserve">
+    <value>Action Bar</value>
+  </data>
+  <data name="Cancel_Button_Text" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="DumpNuGetContentFileStorageActionText" xml:space="preserve">
+    <value>Dump NuGet ContentFileStorage</value>
+  </data>
+  <data name="ReferenceToSelf_Text" xml:space="preserve">
+    <value>reference to self</value>
+  </data>
+  <data name="PathIsNotValid_Text" xml:space="preserve">
+    <value>Path is not valid</value>
+  </data>
+  <data name="DumpSolutionLoadStatisticsActionText" xml:space="preserve">
+    <value>Dump Solution Load Statistics</value>
+  </data>
+  <data name="PasswordShouldNotBeEmpty_Text" xml:space="preserve">
+    <value>Password must not be empty</value>
+  </data>
+  <data name="PreviewPanelOrientationSettingDescription" xml:space="preserve">
+    <value>Preview panel orientation</value>
+  </data>
+  <data name="AlreadyAdded_Text" xml:space="preserve">
+    <value>already added</value>
+  </data>
+  <data name="OutdatedAfterDays_Column_Text" xml:space="preserve">
+    <value>Outdated after, days</value>
+  </data>
+  <data name="NoTargetFrameworkIdProblemInReferences_Text" xml:space="preserve">
+    <value>No TargetFrameworkId problem in references found</value>
+  </data>
+  <data name="ShowPreview_Text" xml:space="preserve">
+    <value>Show Preview</value>
+  </data>
+  <data name="MoveDown_DescriptionText" xml:space="preserve">
+    <value>Move _down</value>
+  </data>
+  <data name="PasswordsMustMatch_Text" xml:space="preserve">
+    <value>Passwords must match</value>
+  </data>
+  <data name="IncompatibleTargetFramework_Text" xml:space="preserve">
+    <value>incompatible target framework</value>
+  </data>
+  <data name="Edit_Button_Text" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="ValueShouldNotBeMoreThan__Text" xml:space="preserve">
+    <value>Value must not be greater than {0}</value>
+  </data>
+  <data name="DumpProjectResolveContextsActionText" xml:space="preserve">
+    <value>Dump Project Resolve Contexts</value>
+  </data>
+  <data name="GoToPreviousLocationActionText" xml:space="preserve">
+    <value>Go to Previous Location</value>
+  </data>
+  <data name="CollapseAll_DescriptionText" xml:space="preserve">
+    <value>_Collapse All</value>
+  </data>
+  <data name="PreviousSearchResult_DescriptionText" xml:space="preserve">
+    <value>_Previous Search Result</value>
+  </data>
+  <data name="ChangesInThisSectionWillBeSavedForTheCurrent_Text" xml:space="preserve">
+    <value>Changes in the following section will be saved for the current solution.</value>
+  </data>
+  <data name="SuggestionNotification_SuggestionNotification_Tooltip_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="DumpNuGetNupkgStorageActionText" xml:space="preserve">
+    <value>Dump NuGet NupkgStorage</value>
+  </data>
+  <data name="UnitTesting_Session_OutputPanel_Header_Aborted" xml:space="preserve">
+    <value>{0} aborted</value>
+  </data>
+  <data name="FilesInTheMatchingDirectoriesAreConsideredOutdtated_Text_Text" xml:space="preserve">
+    <value>Files in the matching directories are considered outdated if they are not modified in the number of days set in the 'Outdated after' column.</value>
+  </data>
+  <data name="Validation_Validators_MustBeValidClassName_Text" xml:space="preserve">
+    <value>The value is not a valid class name</value>
+  </data>
+  <data name="Delete_Outdated_Button_Text" xml:space="preserve">
+    <value>Clean _Up All</value>
+  </data>
+  <data name="CleanUpEachLocationAccordingToTheir_Text" xml:space="preserve">
+    <value>Delete outdated files in all listed locations</value>
+  </data>
+  <data name="SaveTo_Caption" xml:space="preserve">
+    <value>Save To</value>
+  </data>
+  <data name="CanNotAddReference_Caption" xml:space="preserve">
+    <value>Unable to add reference</value>
+  </data>
+  <data name="Validation_Validators_DirectoryAlreadyExists_Text" xml:space="preserve">
+    <value>Directory with the same name already exists</value>
+  </data>
+  <data name="DoesNotExist_Text" xml:space="preserve">
+    <value>does not exist</value>
+  </data>
+  <data name="PathDoesnTExist_Text" xml:space="preserve">
+    <value>Path doesn't exist</value>
+  </data>
+  <data name="DumpProjectFileDataCacheActionText" xml:space="preserve">
+    <value>Dump Project File Data Cache</value>
+  </data>
+  <data name="ChangesOnThisPageWillBeSavedForTheCurrent_Text" xml:space="preserve">
+    <value>Changes on this page will be saved for the current solution.</value>
+  </data>
+  <data name="UsageStatisticsNotifyIconText__0" xml:space="preserve">
+    <value>Your insights shape future {0} updates. Click to see more.</value>
+  </data>
+  <data name="Browse_Button_Text" xml:space="preserve">
+    <value>Browse</value>
+  </data>
+  <data name="DumpNuGetNuGetPackageUsageTrackerActionText" xml:space="preserve">
+    <value>Dump NuGet NuGetPackageUsageTracker</value>
+  </data>
+  <data name="ShowTipsInBulbMenuSettingDescription" xml:space="preserve">
+    <value>Show tips in bulb menu</value>
+  </data>
+  <data name="Evaluating_Text" xml:space="preserve">
+    <value>Evaluating…</value>
+  </data>
+  <data name="DumpNuGetConfigWatcherActionText" xml:space="preserve">
+    <value>Dump NuGet ConfigWatcher</value>
+  </data>
+  <data name="DumpNuGetPackageReferenceTrackerActionText" xml:space="preserve">
+    <value>Dump NuGet PackageReferenceTracker</value>
+  </data>
+  <data name="CanTAddCOMReference_N__Text" xml:space="preserve">
+    <value>Unable to add COM reference '{0}':
+{1}</value>
+  </data>
+  <data name="DumpCurrentProjectsProjectModelActionText" xml:space="preserve">
+    <value>Dump Current Project's Project Model</value>
+  </data>
+  <data name="CollectGarbageActionText" xml:space="preserve">
+    <value>Collect Garbage</value>
+  </data>
+  <data name="DumpFileSystemTrackerActionText" xml:space="preserve">
+    <value>Dump File System Tracker</value>
+  </data>
+  <data name="SelectNext_DescriptionText" xml:space="preserve">
+    <value>Select _Next</value>
+  </data>
+  <data name="InconsistentModificationsWereMadeTo_Text" xml:space="preserve">
+    <value>Inconsistent modifications were made to {0}. Open in the editor to review changes?</value>
+  </data>
+  <data name="PreviewPanelSplitterHorizontalProportionSettingDescription" xml:space="preserve">
+    <value>Preview panel splitter horizontal proportion</value>
+  </data>
+  <data name="Close_DescriptionText" xml:space="preserve">
+    <value>_Close</value>
+  </data>
+  <data name="Description_Column_Text" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="ShowTipsInCompletionPopupSettingDescription" xml:space="preserve">
+    <value>Show tips in completion popup</value>
+  </data>
+  <data name="CleanUpSelectedLocationAccordingToThe_Text" xml:space="preserve">
+    <value>Delete outdated files in the selected location</value>
+  </data>
+  <data name="IrrelevantResults_Text" xml:space="preserve">
+    <value>Irrelevant Results</value>
+  </data>
+  <data name="SelectFile_Caption" xml:space="preserve">
+    <value>Select File</value>
+  </data>
+  <data name="ValueShouldBeAtLeast__Text" xml:space="preserve">
+    <value>Value must be at least {0}</value>
+  </data>
+  <data name="DumpReSharperShortcutsActionText" xml:space="preserve">
+    <value>Dump ReSharper Shortcuts</value>
+  </data>
+  <data name="DumpPlatformsActionText" xml:space="preserve">
+    <value>Dump Platforms</value>
+  </data>
+  <data name="ValueCannotBeEmpty_Text" xml:space="preserve">
+    <value>Value cannot be empty</value>
+  </data>
+  <data name="CleanupFailed_Result_Text" xml:space="preserve">
+    <value>Cleanup failed</value>
+  </data>
+  <data name="DumpLevelDbMapsActionText" xml:space="preserve">
+    <value>Dump LevelDb maps</value>
+  </data>
+  <data name="Remove_DescriptionText" xml:space="preserve">
+    <value>_Remove</value>
+  </data>
+  <data name="DumpSharedDocumentsActionText" xml:space="preserve">
+    <value>Dump Shared Documents</value>
+  </data>
+  <data name="UnitTesting_Session_OutputPanel_Header_Passed" xml:space="preserve">
+    <value>{0} passed</value>
+  </data>
+  <data name="DumpFileSystemPathInterningStatsActionText" xml:space="preserve">
+    <value>Dump FileSystemPath Interning Stats</value>
+  </data>
+  <data name="SaveAs_Caption" xml:space="preserve">
+    <value>Save As</value>
+  </data>
+  <data name="_Files_Text" xml:space="preserve">
+    <value>{0} files</value>
+  </data>
+  <data name="AutomaticCleanup_Header_Text" xml:space="preserve">
+    <value>Scheduled cleanup</value>
+  </data>
+  <data name="SpaceOccupied_Column_Text" xml:space="preserve">
+    <value>Space occupied</value>
+  </data>
+  <data name="DumpInstalledPackagesActionText" xml:space="preserve">
+    <value>Dump Installed Packages</value>
+  </data>
+  <data name="DumpProjectModelActionText" xml:space="preserve">
+    <value>Dump Project Model</value>
+  </data>
+  <data name="Recent_Text" xml:space="preserve">
+    <value>Recent</value>
+  </data>
+  <data name="SuggestionNotification_SuggestionNotification_Disable_all_tips" xml:space="preserve">
+    <value>Disable all tips</value>
+  </data>
+  <data name="SuggestionNotification_SuggestionNotification_Tooltip_Close_And_Disable" xml:space="preserve">
+    <value>Don't show this tip again</value>
+  </data>
+  <data name="Yes_Button_Text" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="UsageStatisticsNotifyIconTitle__0" xml:space="preserve">
+    <value>Help us improve {0}!</value>
+  </data>
+  <data name="TestLicensesActionText" xml:space="preserve">
+    <value>Test Licenses</value>
+  </data>
+  <data name="TestLicenses_Text" xml:space="preserve">
+    <value>Test licenses</value>
+  </data>
+  <data name="SelectPrevious_DescriptionText" xml:space="preserve">
+    <value>Select _Previous</value>
+  </data>
+  <data name="TreeModelBrowserStateSettingsSettingDescription" xml:space="preserve">
+    <value>Tree model browser state settings</value>
+  </data>
+  <data name="Validation_Validators_MustBeValidRelativePath_Text" xml:space="preserve">
+    <value>The value is not a valid path</value>
+  </data>
+  <data name="AnalyzeProjectReferenceProblemsActionText" xml:space="preserve">
+    <value>Analyze Project Reference Problems</value>
+  </data>
+  <data name="UnitTesting_Session_OutputPanel_Header_Failed" xml:space="preserve">
+    <value>{0} failed</value>
+  </data>
+  <data name="SpecifyPathTemplatesForTemporaryFiles_Text_Text" xml:space="preserve">
+    <value>Path templates for temporary files and directories. Environment variables (such as %TEMP%) and wildcards (?,*,**) are supported.</value>
+  </data>
+  <data name="UnitTesting_Session_OutputPanel_Header_Inconclusive" xml:space="preserve">
+    <value>{0} is inconclusive</value>
+  </data>
+  <data name="AssemblyReferencesWillBeAddedOnlyFor_Text" xml:space="preserve">
+    <value>Assembly references will be added only for the following frameworks:
+ {0}</value>
+  </data>
+  <data name="DumpProjectsTargetFrameworkScopesActionText" xml:space="preserve">
+    <value>Dump Project's Target Framework Scopes</value>
+  </data>
+  <data name="SuggestionNotification_SuggestionNotification_Try_now" xml:space="preserve">
+    <value>Try now</value>
+  </data>
+  <data name="AddReferencesSettingsSettingDescription" xml:space="preserve">
+    <value>Add references settings</value>
+  </data>
+  <data name="TemporaryFilesAndLocationsToCleanUp_Text_Text" xml:space="preserve">
+    <value>Temporary files and directories that require regular cleanup</value>
+  </data>
+  <data name="Reset_Button_Text" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="CleanUpO_utdatedSelected_Button_Text" xml:space="preserve">
+    <value>_Clean Up Selected</value>
+  </data>
+  <data name="Copy_DescriptionText" xml:space="preserve">
+    <value>_Copy</value>
+  </data>
+  <data name="DumpAppDomainInformationActionText" xml:space="preserve">
+    <value>Dump AppDomain information</value>
+  </data>
+  <data name="ToSaveTheChangesGloballyClickSaveTo_Text" xml:space="preserve">
+    <value>To save the changes globally, click 'Save To' and choose 'This computer'. </value>
+  </data>
+</root>

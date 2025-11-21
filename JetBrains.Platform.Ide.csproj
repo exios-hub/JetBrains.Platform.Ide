@@ -1,0 +1,409 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--Project was exported from assembly: C:\Users\Aleksandr\.nuget\packages\jetbrains.platform.core.ide\252.0.20250812.212219\DotFiles\JetBrains.Platform.Ide.dll-->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4777834D-6D26-4F15-AE09-70ED0D9E5F4A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AssemblyName>JetBrains.Platform.Ide</AssemblyName>
+    <ApplicationVersion>777.0.0.0</ApplicationVersion>
+    <RootNamespace>JetBrains.IDE</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="JetBrains.Platform.DocumentManager">
+      <HintPath>lib\JetBrains.Platform.DocumentManager.dll</HintPath>
+    </Reference>
+    <Reference Include="JetBrains.Platform.MsBuildHost">
+      <HintPath>lib\JetBrains.Platform.MsBuildHost.dll</HintPath>
+    </Reference>
+    <Reference Include="JetBrains.Platform.ProjectModel">
+      <HintPath>lib\JetBrains.Platform.ProjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="JetBrains.Platform.ProjectModel.Host">
+      <HintPath>lib\JetBrains.Platform.ProjectModel.Host.dll</HintPath>
+    </Reference>
+    <Reference Include="JetBrains.Platform.RdFramework.Shell" />
+    <Reference Include="JetBrains.Platform.RdProtocol" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="System\Runtime\CompilerServices\RefSafetyRulesAttribute.cs" />
+    <Compile Include="AssemblyReferenceClass_PlatformIde.cs" />
+    <Compile Include="IdePerSolutionDataRules.cs" />
+    <Compile Include="CurrentFileTypeExceptionReportDataProviderWithSolu.cs" />
+    <Compile Include="CurrentFileTypeExceptionReportDataProvider.cs" />
+    <Compile Include="EditorManagerEx.cs" />
+    <Compile Include="EnsureWritableToEditorSync.cs" />
+    <Compile Include="IdeFakeSolutionZoneProvider.cs" />
+    <Compile Include="IEditorManager.cs" />
+    <Compile Include="IsFileOpenedProvider.cs" />
+    <Compile Include="IShellEditorManager.cs" />
+    <Compile Include="OpenTabViewer.cs" />
+    <Compile Include="PersistableViewManager.cs" />
+    <Compile Include="SharedDocumentsSynchronizerWithTextControlKnowledg.cs" />
+    <Compile Include="ShellEditorManager.cs" />
+    <Compile Include="ShellEditorManagerHelper.cs" />
+    <Compile Include="ZoneMarker.cs" />
+    <Compile Include="UsageStatistics\ABExperimentApplicationUsagesCollector.cs" />
+    <Compile Include="UsageStatistics\ABExperimentCounterCollector.cs" />
+    <Compile Include="UsageStatistics\FileTypesUsagesCollector.cs" />
+    <Compile Include="UsageStatistics\IActivityUsageCondition.cs" />
+    <Compile Include="UsageStatistics\ActivityUsedNTimesCondition.cs" />
+    <Compile Include="UsageStatistics\AnyActivityUsedCondition.cs" />
+    <Compile Include="UsageStatistics\AllActivitiesUsedCondition.cs" />
+    <Compile Include="UsageStatistics\ActivityUsage.cs" />
+    <Compile Include="UsageStatistics\IProjectTechnologyProvider.cs" />
+    <Compile Include="UsageStatistics\WellKnownProjectTechnologyProvider.cs" />
+    <Compile Include="UsageStatistics\ISolutionTechnologyProvider.cs" />
+    <Compile Include="UsageStatistics\LicensedEntityUsageTrackerSolutionComponent.cs" />
+    <Compile Include="UsageStatistics\ILicensedEntityUsageCheckerByProject.cs" />
+    <Compile Include="UsageStatistics\SolutionActivityTrackingComponent.cs" />
+    <Compile Include="UsageStatistics\StatisticsSessionController.cs" />
+    <Compile Include="UsageStatistics\TextControlActivityTracker.cs" />
+    <Compile Include="UI\ActionModelTransformer.cs" />
+    <Compile Include="UI\ActionModelOverridingTransformer.cs" />
+    <Compile Include="UI\IBePopupHost.cs" />
+    <Compile Include="UI\BePopupHost.cs" />
+    <Compile Include="UI\IIconHost.cs" />
+    <Compile Include="UI\IconHostBase.cs" />
+    <Compile Include="UI\IDialogHost.cs" />
+    <Compile Include="UI\DialogHostEx.cs" />
+    <Compile Include="UI\DialogHost.cs" />
+    <Compile Include="UI\DialogHostExtensions.cs" />
+    <Compile Include="UI\IToolWindowHost.cs" />
+    <Compile Include="UI\ToolWindowHost.cs" />
+    <Compile Include="UI\SolutionToolWindowContent`1.cs" />
+    <Compile Include="UI\Options\TableModelEntry.cs" />
+    <Compile Include="UI\Options\BeOptionsPageTableModel`4.cs" />
+    <Compile Include="UI\Options\BeSimpleOptionsPage.cs" />
+    <Compile Include="UI\Options\TableEntry`2.cs" />
+    <Compile Include="UI\Options\TableModel`3.cs" />
+    <Compile Include="UI\Options\OptionsTableColumn`2.cs" />
+    <Compile Include="UI\Options\IOptionsTreeGridConfiguration.cs" />
+    <Compile Include="UI\Options\OptionsTableConfiguration`3.cs" />
+    <Compile Include="UI\Options\OptionsPageViewFactorySolution.cs" />
+    <Compile Include="UI\Extensions\AbstractColorEx.cs" />
+    <Compile Include="UI\Extensions\BeCreationExtensions.cs" />
+    <Compile Include="UI\Extensions\BeControls.cs" />
+    <Compile Include="UI\Extensions\MenuView.cs" />
+    <Compile Include="UI\Extensions\BrowsePathOptions.cs" />
+    <Compile Include="UI\Extensions\BrowsePathValidation.cs" />
+    <Compile Include="UI\Extensions\NewPathOptions.cs" />
+    <Compile Include="UI\Extensions\BeComboBoxExtensions.cs" />
+    <Compile Include="UI\Extensions\OnCreateComboItem`1.cs" />
+    <Compile Include="UI\Extensions\PresentComboItem`2.cs" />
+    <Compile Include="UI\Extensions\CoveredInTest.cs" />
+    <Compile Include="UI\Extensions\ReadyForTest.cs" />
+    <Compile Include="UI\Extensions\NotReadyForTest.cs" />
+    <Compile Include="UI\Extensions\NoTestNeeded.cs" />
+    <Compile Include="UI\Extensions\OnResetValue.cs" />
+    <Compile Include="UI\Extensions\BeContainerExtensions.cs" />
+    <Compile Include="UI\Extensions\BeDependancy.cs" />
+    <Compile Include="UI\Extensions\VolumeSize.cs" />
+    <Compile Include="UI\Extensions\BeWizard.cs" />
+    <Compile Include="UI\Extensions\ValueEditorWithCustomBeControlPopupExtensions.cs" />
+    <Compile Include="UI\Extensions\BeDataGridExtensions.cs" />
+    <Compile Include="UI\Extensions\BeGetterExtensions.cs" />
+    <Compile Include="UI\Extensions\BeControlSettings.cs" />
+    <Compile Include="UI\Extensions\BeLayouterExtensions.cs" />
+    <Compile Include="UI\Extensions\PresentColumnElementsWithSpan`1.cs" />
+    <Compile Include="UI\Extensions\PresentColumnElements`1.cs" />
+    <Compile Include="UI\Extensions\PresentColumnElementWithMinSize`1.cs" />
+    <Compile Include="UI\Extensions\PresentColumnElementWithFill`1.cs" />
+    <Compile Include="UI\Extensions\SpanGridRowProperties.cs" />
+    <Compile Include="UI\Extensions\BeMenuExtensions.cs" />
+    <Compile Include="UI\Extensions\TextControlIdHost.cs" />
+    <Compile Include="UI\Extensions\BeSortingEx.cs" />
+    <Compile Include="UI\Extensions\BeStyleExtensions.cs" />
+    <Compile Include="UI\Extensions\BeToggleControlsExtensions.cs" />
+    <Compile Include="UI\Extensions\BeToolBarActionGroup.cs" />
+    <Compile Include="UI\Extensions\BeToolbarAction.cs" />
+    <Compile Include="UI\Extensions\BeToolWindowExtensions.cs" />
+    <Compile Include="UI\Extensions\PresentListLine`1.cs" />
+    <Compile Include="UI\Extensions\PresentTreeLineWithChildren`2.cs" />
+    <Compile Include="UI\Extensions\PresentTreeLine`1.cs" />
+    <Compile Include="UI\Extensions\BeTreeGridExtensions.cs" />
+    <Compile Include="UI\Extensions\TreeCheckBehavior.cs" />
+    <Compile Include="UI\Extensions\BeSearchActions.cs" />
+    <Compile Include="UI\Extensions\BeAdvancedSearchData.cs" />
+    <Compile Include="UI\Extensions\CommonBehaviorAttribute.cs" />
+    <Compile Include="UI\Extensions\CommonShortcutHelper.cs" />
+    <Compile Include="UI\Extensions\BeListAddAction.cs" />
+    <Compile Include="UI\Extensions\BeListAction.cs" />
+    <Compile Include="UI\Extensions\TreeGridActionData`1.cs" />
+    <Compile Include="UI\Extensions\BeInvalidValuePropagation.cs" />
+    <Compile Include="UI\Extensions\BeUtil.cs" />
+    <Compile Include="UI\Extensions\BeUtilExtensions.cs" />
+    <Compile Include="UI\Extensions\BeLocalCookie.cs" />
+    <Compile Include="UI\Extensions\GroupingEventForCollection`1.cs" />
+    <Compile Include="UI\Extensions\IElementFilter.cs" />
+    <Compile Include="UI\Extensions\ITextAttributesKeyProvider.cs" />
+    <Compile Include="UI\Extensions\PlatformTextAttributesKeyProvider.cs" />
+    <Compile Include="UI\Extensions\ValueDescription.cs" />
+    <Compile Include="UI\Extensions\IconAttribute.cs" />
+    <Compile Include="UI\Extensions\EnumHelper.cs" />
+    <Compile Include="UI\Extensions\AttributeId.cs" />
+    <Compile Include="UI\Extensions\RichAttributedTextExtensions.cs" />
+    <Compile Include="UI\Extensions\RichTextExtensions.cs" />
+    <Compile Include="UI\Extensions\Validation\AttributeBasedValidator.cs" />
+    <Compile Include="UI\Extensions\Validation\BeValidationExtensions.cs" />
+    <Compile Include="UI\Extensions\Validation\ObjectValidator.cs" />
+    <Compile Include="UI\Extensions\Validation\ObjectValidator`1.cs" />
+    <Compile Include="UI\Extensions\Validation\ObjectValidatorExtensions.cs" />
+    <Compile Include="UI\Extensions\Validation\SimpleValidationRuleOnProperty`1.cs" />
+    <Compile Include="UI\Extensions\Validation\ValidationRule.cs" />
+    <Compile Include="UI\Extensions\Validation\ValidationRules`1.cs" />
+    <Compile Include="UI\Extensions\Validation\ValidationRuleWithProperty`1.cs" />
+    <Compile Include="UI\Extensions\Validation\Validators\MustBeValidClassNameAttribute.cs" />
+    <Compile Include="UI\Extensions\Validation\Validators\MustBeValidNamespaceAttribute.cs" />
+    <Compile Include="UI\Extensions\Validation\Validators\MustBeValidRelativePathAttribute.cs" />
+    <Compile Include="UI\Extensions\Validation\Validators\PathMustNotBeEmptyAttribute.cs" />
+    <Compile Include="UI\Extensions\Validation\Validators\PathMustNotExistAttribute.cs" />
+    <Compile Include="UI\Extensions\Validation\Validators\ReSharperValidationAttribute.cs" />
+    <Compile Include="UI\Extensions\Properties\ActionGroupHost.cs" />
+    <Compile Include="UI\Extensions\Properties\BeControlSizes.cs" />
+    <Compile Include="UI\Extensions\Properties\BeMargins.cs" />
+    <Compile Include="UI\Extensions\Properties\GetDataRules.cs" />
+    <Compile Include="UI\Extensions\Properties\BeControlsDataRuleProvider.cs" />
+    <Compile Include="UI\Extensions\Properties\BeTreeGridDataConstants`1.cs" />
+    <Compile Include="UI\Extensions\Properties\BeTreeGridDataRuleProvider`1.cs" />
+    <Compile Include="UI\Extensions\Properties\CheckBoxListNodeProperties.cs" />
+    <Compile Include="UI\Extensions\Properties\CheckBoxTreeNodeProperties.cs" />
+    <Compile Include="UI\Extensions\Properties\IdMap`1.cs" />
+    <Compile Include="UI\Extensions\Properties\ContextIdMap.cs" />
+    <Compile Include="UI\Extensions\Properties\IdMapEx.cs" />
+    <Compile Include="UI\Extensions\Properties\ListNodeProperties.cs" />
+    <Compile Include="UI\Extensions\Properties\RadioButtonProperties.cs" />
+    <Compile Include="UI\Extensions\Properties\ComboItemProperties.cs" />
+    <Compile Include="UI\Extensions\Properties\MenuItemProperties.cs" />
+    <Compile Include="UI\Extensions\Properties\TreeConfiguration.cs" />
+    <Compile Include="UI\Extensions\Properties\TreeConfigurationExtensions.cs" />
+    <Compile Include="UI\Extensions\Properties\TreeConfigurationWithColumnPresentations`1.cs" />
+    <Compile Include="UI\Extensions\Properties\TreeConfigurationWithTreeColumnPresentations`1.cs" />
+    <Compile Include="UI\Extensions\Properties\TreeConfigurationWithListColumnPresentations`1.cs" />
+    <Compile Include="UI\Extensions\Properties\TreeGridElement.cs" />
+    <Compile Include="UI\Extensions\Properties\TreeNodeProperties.cs" />
+    <Compile Include="UI\Extensions\Properties\TreeNodePropertiesWithChildren`1.cs" />
+    <Compile Include="UI\Extensions\PathActions\BeSimplePathValidationRules.cs" />
+    <Compile Include="UI\Extensions\PathActions\CustomEditableComboActionData.cs" />
+    <Compile Include="UI\Extensions\PathActions\EditableComboPathControlData.cs" />
+    <Compile Include="UI\Extensions\PathActions\ExtendableTextBoxPathData.cs" />
+    <Compile Include="UI\Extensions\PathActions\IPathControlData`1.cs" />
+    <Compile Include="UI\Extensions\PathActions\DataForPathSelectionDialog.cs" />
+    <Compile Include="UI\Extensions\PathActions\PathControlData`1.cs" />
+    <Compile Include="UI\Extensions\PathActions\TextBoxInGridPathData.cs" />
+    <Compile Include="UI\Extensions\PathActions\TextBoxInGridRelativePathData.cs" />
+    <Compile Include="TreeBrowser\ITreeModelBrowserDescriptorHolder.cs" />
+    <Compile Include="TreeBrowser\TreeModelBrowserDescriptor.cs" />
+    <Compile Include="TreeBrowser\TreeModelBrowserDescriptorBase.cs" />
+    <Compile Include="TreeBrowser\TreeModelBrowserPanelPersistence.cs" />
+    <Compile Include="TreeBrowser\TreeModelBrowserPanelPersistenceSettings.cs" />
+    <Compile Include="TreeBrowser\TreeModelBrowserPanelPersistenceSettingsUpgrader.cs" />
+    <Compile Include="TreeBrowser\TreeModelPresentableViewWrapper.cs" />
+    <Compile Include="TreeBrowser\UpdateEventHandler.cs" />
+    <Compile Include="TreeBrowser\UpdateEventArgs.cs" />
+    <Compile Include="TreeBrowser\UpdateKind.cs" />
+    <Compile Include="StackTrace\StackTraceBuilderBase.cs" />
+    <Compile Include="StackTrace\StackTracePathResolveHelper.cs" />
+    <Compile Include="StackTrace\StackTracePathResolverCache.cs" />
+    <Compile Include="StackTrace\StackTraceProtocols.cs" />
+    <Compile Include="ResultList\AnonymousResultListHandler.cs" />
+    <Compile Include="ResultList\ResultListActionGroup.cs" />
+    <Compile Include="ResultList\ResultListIdeActions.cs" />
+    <Compile Include="ResultList\ResultListImplZone.cs" />
+    <Compile Include="ResultList\ResultListManager.cs" />
+    <Compile Include="ResultList\ResultListValue.cs" />
+    <Compile Include="ResultList\UIResultListPublisherAutomation.cs" />
+    <Compile Include="ResultList\Actions\ResultList_GoToNextLocationAction.cs" />
+    <Compile Include="ResultList\Actions\ResultList_GoToPrevLocationAction.cs" />
+    <Compile Include="ResultList\Actions\ZoneMarker.cs" />
+    <Compile Include="ProjectModel\ProjectContextUpdater.cs" />
+    <Compile Include="PerClientComponents\ClientKind.cs" />
+    <Compile Include="PerClientComponents\ClientSessionBase.cs" />
+    <Compile Include="PerClientComponents\ClientSessionEx.cs" />
+    <Compile Include="PerClientComponents\ClientSessionManagerBase.cs" />
+    <Compile Include="PerClientComponents\ClientSessionManagerEx.cs" />
+    <Compile Include="PerClientComponents\ClientType.cs" />
+    <Compile Include="PerClientComponents\ClientTypeEx.cs" />
+    <Compile Include="PerClientComponents\DataPerClientId`1.cs" />
+    <Compile Include="PerClientComponents\IClientSession.cs" />
+    <Compile Include="PerClientComponents\IClientSessionManager.cs" />
+    <Compile Include="PerClientComponents\IPerClientComponentDescriptor.cs" />
+    <Compile Include="PerClientComponents\IShellClientSession.cs" />
+    <Compile Include="PerClientComponents\ISolutionClientSession.cs" />
+    <Compile Include="PerClientComponents\PerClientComponentAttributeBase.cs" />
+    <Compile Include="PerClientComponents\PerClientComponentsBase`1.cs" />
+    <Compile Include="PerClientComponents\PerClientShellAssertionComponent.cs" />
+    <Compile Include="PerClientComponents\PerClientSolutionAssertionComponent.cs" />
+    <Compile Include="PerClientComponents\PerClientPartCatalogTypeComponentDescriptor.cs" />
+    <Compile Include="PerClientComponents\ShellClientSession.cs" />
+    <Compile Include="PerClientComponents\ShellClientSessionManager.cs" />
+    <Compile Include="PerClientComponents\ShellPerClientComponentAttribute.cs" />
+    <Compile Include="PerClientComponents\ShellPerClientComponents.cs" />
+    <Compile Include="PerClientComponents\ShellPerClientDataRulesProvider.cs" />
+    <Compile Include="PerClientComponents\SolutionClientSession.cs" />
+    <Compile Include="PerClientComponents\SolutionClientSessionManager.cs" />
+    <Compile Include="PerClientComponents\SolutionPerClientComponentAttribute.cs" />
+    <Compile Include="PerClientComponents\SolutionPerClientComponents.cs" />
+    <Compile Include="PerClientComponents\SolutionPerClientDataRulesProvider.cs" />
+    <Compile Include="Output\IOutputLogger.cs" />
+    <Compile Include="Output\IOutputLoggerNotifier.cs" />
+    <Compile Include="NuGet\IdeNuGetCommonOperations.cs" />
+    <Compile Include="NuGet\ZoneMarker.cs" />
+    <Compile Include="Internal\IdeIntoInternalProjectsMenu.cs" />
+    <Compile Include="Internal\IdeProjectReferencesIntoInternalProjectsMenu.cs" />
+    <Compile Include="Internal\IdeIntoInternalActionsMenu.cs" />
+    <Compile Include="Internal\IdeIntoInternalToolsMenu.cs" />
+    <Compile Include="Internal\IdeIntoInternalDumpMenu.cs" />
+    <Compile Include="Internal\ZoneMarker.cs" />
+    <Compile Include="Internal\ProjectModelActions\AnalyzeProjectReferenceProblemsAction.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpCurrentProjectProjectModel.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpMsbuildData.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpOutputAssembliesCache.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpProjectFileDataCache.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpProjectModel.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpProjectResolveContexts.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpSolutionLoadStatistics.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpTargetFrameworkIds.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpTargetFrameworkScopes.cs" />
+    <Compile Include="Internal\ProjectModelActions\DumpAllTargetFrameworkScopes.cs" />
+    <Compile Include="Internal\NuGet\NuGetDumpActionGroup.cs" />
+    <Compile Include="Internal\NuGet\NuGetDumpContentFileStorageAction.cs" />
+    <Compile Include="Internal\NuGet\NuGetDumpFolderManagerAction.cs" />
+    <Compile Include="Internal\NuGet\NuGetDumpLockFileTrackerAction.cs" />
+    <Compile Include="Internal\NuGet\NuGetDumpConfigWatcherAction.cs" />
+    <Compile Include="Internal\NuGet\NuGetDumpNupkgStorageAction.cs" />
+    <Compile Include="Internal\NuGet\NuGetDumpPackageReferenceTrackerAction.cs" />
+    <Compile Include="Internal\NuGet\NuGetDumpPackageUsageTrackerAction.cs" />
+    <Compile Include="Internal\NuGet\ZoneMarker.cs" />
+    <Compile Include="Internal\NuGet\Fetching\NuGetDumpIconLoaderAction.cs" />
+    <Compile Include="Internal\NuGet\Fetching\ZoneMarker.cs" />
+    <Compile Include="Internal\License\TestLicensesAction.cs" />
+    <Compile Include="Internal\DumpActions\DumpAppDomainAction.cs" />
+    <Compile Include="Internal\DumpActions\DumpComponentStatesAction.cs" />
+    <Compile Include="Internal\DumpActions\DumpFileSystemPathInterning.cs" />
+    <Compile Include="Internal\DumpActions\DumpFileSystemTrackerAction.cs" />
+    <Compile Include="Internal\DumpActions\DumpInstalledPackages.cs" />
+    <Compile Include="Internal\DumpActions\DumpLevelDbMaps.cs" />
+    <Compile Include="Internal\DumpActions\DumpLevelDbMapsStatsAction.cs" />
+    <Compile Include="Internal\DumpActions\DumpNonBlittableStructs.cs" />
+    <Compile Include="Internal\DumpActions\DumpPlatformsAction.cs" />
+    <Compile Include="Internal\DumpActions\DumpReSharperActionsAction.cs" />
+    <Compile Include="Internal\DumpActions\DumpSharedDocumentsAction.cs" />
+    <Compile Include="Internal\DocumentMarkupDiagnostics\DumpChangeManagerAction.cs" />
+    <Compile Include="Internal\DocumentMarkupDiagnostics\DumpDocumentMarkupAction.cs" />
+    <Compile Include="Internal\CommonActions\CompactLohAction.cs" />
+    <Compile Include="Internal\CommonActions\GcAction.cs" />
+    <Compile Include="Internal\CommonActions\SynchronizeAction.cs" />
+    <Compile Include="InEditorFloatingPopup\IInEditorFloatingPopup.cs" />
+    <Compile Include="InEditorFloatingPopup\InEditorFloatingPopupEx.cs" />
+    <Compile Include="InEditorFloatingPopup\IInEditorFloatingPopupProvider.cs" />
+    <Compile Include="FeatureSuggestion\FeatureSuggesterEx.cs" />
+    <Compile Include="FeatureSuggestion\FeatureSuggestionMode.cs" />
+    <Compile Include="FeatureSuggestion\FeatureSuggestionSettings.cs" />
+    <Compile Include="FeatureSuggestion\IFeatureSuggester.cs" />
+    <Compile Include="FeatureSuggestion\IFeatureSuggestion.cs" />
+    <Compile Include="FeatureSuggestion\INotifySuggestionEvents.cs" />
+    <Compile Include="FeatureSuggestion\ISuggestionWithDisableAllAction.cs" />
+    <Compile Include="FeatureSuggestion\IFeatureSuggestionAspect.cs" />
+    <Compile Include="FeatureSuggestion\IgnoreFeatureSuggestionModeAspect.cs" />
+    <Compile Include="FeatureSuggestion\NotifyDisableMeAspect.cs" />
+    <Compile Include="FeatureSuggestion\CustomSuggestionsIntervalAspect.cs" />
+    <Compile Include="FeatureSuggestion\NoSuggestionsIntervalAspect.cs" />
+    <Compile Include="FeatureSuggestion\SuggestionShowsLimitAspect.cs" />
+    <Compile Include="FeatureSuggestion\DisableWhenSuggestionAcceptedAspect.cs" />
+    <Compile Include="FeatureSuggestion\DisableByActivityUsageAspect.cs" />
+    <Compile Include="FeatureSuggestion\OverrideCurrentSuggestionAspect.cs" />
+    <Compile Include="FeatureSuggestion\ISuggestionNotification.cs" />
+    <Compile Include="FeatureSuggestion\IFeatureSuggestionNotificationProvider.cs" />
+    <Compile Include="FeatureSuggestion\IFeatureSuggestionNotifier.cs" />
+    <Compile Include="FeatureSuggestion\IFeatureSuggestionNotificationViewModel.cs" />
+    <Compile Include="EditorUIAdornment\EditorUIAdornmentSynchronizer.cs" />
+    <Compile Include="EditorUIAdornment\IEditorUIAdorner.cs" />
+    <Compile Include="EditorUIAdornment\IEditorUIAdornment.cs" />
+    <Compile Include="Documents\ExternalChangeProcessorWithEditorAndDocuments.cs" />
+    <Compile Include="Documents\SharedDocumentsInconsistentModificationsHandler.cs" />
+    <Compile Include="DiskCleanup\DiskCleanupOptionPage.cs" />
+    <Compile Include="DiskCleanup\ZoneMarker.cs" />
+    <Compile Include="Diagnostics\ComponentContainersCtorOwnTimeDumper.cs" />
+    <Compile Include="Diagnostics\EditorContextDumper.cs" />
+    <Compile Include="Diagnostics\EditorDumpActionBase`1.cs" />
+    <Compile Include="Diagnostics\EditorDumper.cs" />
+    <Compile Include="Debugger\IDebuggerZone.cs" />
+    <Compile Include="AddReference\AddReferenceItemCollector.cs" />
+    <Compile Include="AddReference\AddReferenceItemVisitor.cs" />
+    <Compile Include="AddReference\AddReferenceItemVisitor`1.cs" />
+    <Compile Include="AddReference\AddReferenceUtils.cs" />
+    <Compile Include="AddReference\IAddReferenceItem.cs" />
+    <Compile Include="AddReference\AddReferenceItemModificators.cs" />
+    <Compile Include="AddReference\AddReferenceGroup.cs" />
+    <Compile Include="AddReference\IAddReferenceSource.cs" />
+    <Compile Include="AddReference\WellKnownGroups.cs" />
+    <Compile Include="AddReference\Sources\AddReferenceFromComComponents.cs" />
+    <Compile Include="AddReference\Sources\AddReferenceFromFoldersBase.cs" />
+    <Compile Include="AddReference\Sources\AddReferenceFromNearbyFolders.cs" />
+    <Compile Include="AddReference\Sources\AddReferenceFromSystemFolders.cs" />
+    <Compile Include="AddReference\Sources\AddReferenceToProjects.cs" />
+    <Compile Include="AddReference\Items\AddAssemblyReference.cs" />
+    <Compile Include="AddReference\Items\AddComReference.cs" />
+    <Compile Include="AddReference\Items\AddProjectReference.cs" />
+    <Compile Include="AddReference\Executor\AddComReferenceHelper.cs" />
+    <Compile Include="AddReference\Executor\AddReferenceExecutor.cs" />
+    <Compile Include="AddReference\Executor\AddReferenceExtension.cs" />
+    <Compile Include="AddReference\Executor\AddReferencesFromRecentLocations.cs" />
+    <Compile Include="AddReference\Executor\AddReferencesSettings.cs" />
+    <Compile Include="AddReference\Executor\AddReferencesHelper.cs" />
+    <Compile Include="AddReference\Executor\AddReferencesSession.cs" />
+    <Compile Include="AddReference\Action\AddReferenceController.cs" />
+    <Compile Include="AddReference\Action\AddReferenceNavigationHandlerDefault.cs" />
+    <Compile Include="AddReference\Action\DefaultReferenceExecutor.cs" />
+    <Compile Include="Actions\Test\ActionsTestGroup.cs" />
+    <Compile Include="Actions\Test\TestActionDataRuleProvider.cs" />
+    <Compile Include="Actions\Test\TestActionRequirementDataConstant.cs" />
+    <Compile Include="Actions\Test\TestRequirementWithQueueingWriteActivityAfterDone.cs" />
+    <Compile Include="Actions\Test\TestActionWithAcquiringWriteLockBeforeHandshakeBas.cs" />
+    <Compile Include="Actions\Test\TestActionWithRequirementBase`1.cs" />
+    <Compile Include="Actions\Test\TestActionWithRequirement.cs" />
+    <Compile Include="Actions\Test\TestActionWithRequirementBase.cs" />
+    <Compile Include="Actions\Test\TestActionWithRequirementDataConstants.cs" />
+    <Compile Include="Actions\Test\TestThreeTimesFailedRequirement.cs" />
+    <Compile Include="Actions\Test\TestActionWithRequirementInterruptingBase.cs" />
+    <Compile Include="Actions\Test\TestRequirement.cs" />
+    <Compile Include="Actions\Test\TestReadyRequirement.cs" />
+    <Compile Include="Actions\Test\TestRequirementBase.cs" />
+    <Compile Include="Resources\Strings.cs" />
+    <Compile Include="AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Strings.resx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include=".gitignore" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+</Project>
